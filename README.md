@@ -117,4 +117,13 @@ images/                            figures for this README
 Step-and-Servo-Motors-Control.pdf  project report
 Hardware-Setup.jpg                 photo of the hardware setup (full size)
 Servo-motor.mp4, Step-motor.mp4    videos
+LICENSE                            MIT License (my code only)
 ```
+
+## License
+
+The code written by me is available under the [MIT License](LICENSE).
+
+The license does not cover the files and functions provided in the course (see
+[My code and course code](#my-code-and-course-code)), some of which are marked "Copyright: RT-ED",
+or the motor datasheets in [Documents/](Documents). They belong to their owners.
